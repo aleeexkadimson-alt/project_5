@@ -8,7 +8,7 @@ from tkinter import messagebox
 def show_main_menu(parent, role="admin"):
     menu = Toplevel(parent)
     menu.iconbitmap("icon.ico")
-    menu.geometry("1520x1080")
+    menu.state("zoomed")
     menu.resizable(False,False)
     menu.title("Alex's Page")
 
@@ -16,6 +16,7 @@ def show_main_menu(parent, role="admin"):
         if role == "guest":
             messagebox.showwarning("Access denied","You are only a Guest!Please become an Administrator or Special Guest")
         else:
+            menu.withdraw()
             category(menu,role)
 
 

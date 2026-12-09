@@ -1,10 +1,10 @@
 from tkinter import *
 from tkinter import messagebox
 import json
-def show_films(parent):
+def show_films(parent, role="admin"):
     films = Toplevel(parent)
     films.iconbitmap("icon.ico")
-    films.geometry("1520x1080")
+    films.state("zoomed")
     films.resizable(False,False)
     films.title("Films")
     def go_back():

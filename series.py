@@ -1,7 +1,7 @@
 from tkinter import *
 from tkinter import messagebox
 import json
-def show_series(parent):
+def show_series(parent,role="admin"):
     series = Toplevel(parent)
     series.iconbitmap("icon.ico")
     series.geometry("1520x1080")

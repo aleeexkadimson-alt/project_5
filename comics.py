@@ -1,10 +1,10 @@
 from tkinter import *
 from tkinter import messagebox
 import json
-def show_comics(parent):
+def show_comics(parent,role="admin"):
     comics = Toplevel(parent)
     comics.iconbitmap("icon.ico")
-    comics.geometry("1520x1080")
+    comics.state("zoomed")
     comics.resizable(False,False)
     comics.title("Comics")
     def go_back():

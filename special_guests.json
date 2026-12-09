@@ -11,6 +11,10 @@
         {
             "login": "jack",
             "password": "123455"
+        },
+        {
+            "login": "sally",
+            "password": "123456"
         }
     ]
 }
