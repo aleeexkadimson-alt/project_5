@@ -10,6 +10,7 @@ def show_films(parent, role="admin"):
     def go_back():
         films.destroy()
         parent.deiconify()
+        parent.state("zoomed")
 
     title = Label(films, text= "ALEX'S PAGE",font=("Comic Sans MS",40,"bold"),fg="orange")
     title.pack(pady=35)

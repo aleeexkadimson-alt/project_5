@@ -1,10 +1,6 @@
 {
     "special_guests": [
         {
-            "login": "derek",
-            "password": "Derek1"
-        },
-        {
             "login": "alice",
             "password": "alice1"
         },
@@ -15,6 +11,10 @@
         {
             "login": "sally",
             "password": "123456"
+        },
+        {
+            "login": "anna",
+            "password": "121212"
         }
     ]
 }

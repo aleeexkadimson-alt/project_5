@@ -9,7 +9,7 @@ def show_administrator(window):
     global color_index
     admin = Toplevel(window)
     admin.iconbitmap("icon.ico")
-    admin.geometry("1520x1080")
+    admin.state("zoomed")
     admin.resizable(False,False)
     admin.title("Alex's Page (Administrator)")
     admin.configure(bg=colors[color_index])
@@ -22,7 +22,8 @@ def show_administrator(window):
 
     btn1 = Button(admin,text="People",fg="orange",bg="white",font=("Comic Sans MS",20,"bold"),width=20,command= lambda: show_people(admin))
     btn1.pack(pady=20)
-
+    
+    
     btn2 = Button(admin, text= "Main menu",fg="orange",bg="white",font=("Comic Sans MS",20,"bold"),width=20,command=lambda: show_main_menu(admin))
     btn2.pack(pady=20)
 

@@ -5,7 +5,7 @@ import json
 def show_edit_menu(parent):
     edit = Toplevel(parent)
     edit.iconbitmap("icon.ico")
-    edit.geometry("1520x1080")
+    edit.state("zoomed")
     edit.resizable(False,False)
     edit.title("Edit Menu")
 
@@ -114,9 +114,9 @@ def show_edit_menu(parent):
     add = Button(edit,text="Add",font=("Comic Sans MS",18,"bold"),fg="orange",bg="white",width=25,command= add_content)
     add.pack(pady=30)
 
-    generate = Button(edit,text="Generate with Gemini",font=("Comic Sans MS",18,"bold"),fg="orange",bg="white",width=25,command= generate)
+    generate = Button(edit,text="Comment",font=("Comic Sans MS",18,"bold"),fg="orange",bg="white",width=25,command= generate)
     generate.pack(pady=30) 
 
-    save = Button(edit,text="Save Description",font=("Comic Sans MS",15,"bold"),command= save_description)
+    save = Button(edit,text="Save comment",font=("Comic Sans MS",15,"bold"),command= save_description)
     save.pack(pady=10,side=BOTTOM)
                                                 

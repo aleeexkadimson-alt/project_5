@@ -1,8 +1,9 @@
 {
-    "comics":[
-
-
-
-        
+    "comics": [
+        {
+            "title": "The Nice House On The Lake",
+            "description": "",
+            "comments": []
+        }
     ]
 }
